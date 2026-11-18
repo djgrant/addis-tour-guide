@@ -79,7 +79,7 @@ export const tours = [
     ],
   },
   {
-    id: 'day-trip',
+    id: 'north day-trip',
     title: 'Day Trip: Debre Libanos & Blue Nile Gorge',
     duration: 'Full day',
     groupSize: 'Up to 8',
@@ -95,7 +95,7 @@ export const tours = [
     ],
   },
   {
-    id: 'day-trip',
+    id: 'south ward day-trip',
     title: 'Day Trip: Wonchi Crater Lake & Ambo',
     duration: 'Fullday',
     groupSize: 'Up to 8',
