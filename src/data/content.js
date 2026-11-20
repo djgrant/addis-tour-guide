@@ -99,10 +99,7 @@ export const tours = [
     title: 'Day Trip: Wonchi Crater Lake & Ambo',
     duration: 'Full day',
     groupSize: 'Up to 8',
-    images: [
-      '/img/caption%20(14).jpg',
-      '/img/ethiopia-centeral-tour.jpg',
-    ],  
+    image: '/img/caption%20(14).jpg',
     summary:
       'Ambo is situated at an altitude of 2,100 meters, providing a refreshing retreat famous across the nation for its naturally carbonated mineral water and healing thermal springs. Wonchi is a mountain elevated around 3,200 meters formed by an extinct volcanic caldera, with Harro Crater Lake 450 meters below the rim—featuring hot springs, waterfalls, valleys, and two islands.',
     highlights: [
