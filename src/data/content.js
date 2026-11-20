@@ -95,19 +95,18 @@ export const tours = [
     ],
   },
   {
-    id: 'south ward day-trip',
+    id: 'southward-day-trip',
     title: 'Day Trip: Wonchi Crater Lake & Ambo',
-    duration: 'Fullday',
+    duration: 'Full day',
     groupSize: 'Up to 8',
     image: '/img/blog-index.jpg',
     summary:
-      'Ambo is situated at analtitide of 2100 meters, it provides refreshing retreat famous across the nation for its naturally carbonated mineral water and healing thermal spring.',
-      'Wonchi is mountian elevated around 3200 meter found by extnict volcanic caldera named Harro crater lake 450 meter below the rim. The caldera also contains hot springs, Water falls, Valleys and two islands.',
-    higlights: [
+      'Ambo is situated at an altitude of 2,100 meters, providing a refreshing retreat famous across the nation for its naturally carbonated mineral water and healing thermal springs. Wonchi is a mountain elevated around 3,200 meters formed by an extinct volcanic caldera, with Harro Crater Lake 450 meters below the rim—featuring hot springs, waterfalls, valleys, and two islands.',
+    highlights: [
       'Equestrian adventure',
       'Hot springs resort',
       'Horse riding',
-      'Boat trip a midst natural forests',
+      'Boat trip amidst natural forests',
     ],
   },
   {
