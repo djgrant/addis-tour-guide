@@ -126,6 +126,7 @@ export const tours = [
       'Archaeological on-site museum complex',
     ],
   },
+  {
     id: 'custom',
     title: 'Custom Tour',
     duration: 'Your choice',
