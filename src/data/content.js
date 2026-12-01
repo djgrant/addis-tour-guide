@@ -83,7 +83,7 @@ export const tours = [
     title: 'Day Trip: Debre Libanos & The Blue Nile Gorge',
     duration: 'Full day',
     groupSize: 'Up to 8',
-    image: '/static/img/debre-libanos.jpg (2).jpg',
+    image: '/img/debre-libanos.jpg (2).jpg',
     summary:
       "Escape the city for breathtaking highland scenery, an ancient monastery, and one of Africa's most spectacular natural wonders. Debre Libanos is one of the oldest and most revered monasteries in Ethiopia, founded in 1284. Situated 110 km north of Addis Ababa, it remains both a major pilgrimage destination and one of Ethiopia’s most scenic cultural sites. Nearby, the Portuguese Bridge offers dramatic views of the scenic wonders of the Jemma River Gorge. The rocky cliffs and thick vegetation pocketed along the gorge make it a premier destination for spotting families of endemic Gelada baboons as well as rare highland birds, including Lammergeyers and Rüppell’s Vultures.",
     highlights: [
@@ -113,7 +113,7 @@ export const tours = [
     title: 'Day Trip: Tiya Stelae, Adadi Mariam & Melka Kunture',
     duration: 'Full day',
     groupSize: 'Up to 8',
-    image: '/static/img/tiya-stelae.jpg',
+    image: '/img/tiya-stelae.jpg',
     summary:
       'Journey along the road to three ancient southern landmarks—exploring prehistoric archaeology, a rock-hewn church, and mysterious megalithic monuments. Tiya Stelae is a UNESCO World Heritage site (inscribed in 1980) featuring 36 ancient monuments, including 32 heavily carved pillars decorated with enigmatic symbols that reflect the fascinating lifestyle and culture of early humans. Nearby Adadi Mariam is Ethiopia’s southernmost functioning rock-hewn monolithic church, dated by scholars between the 12th and 14th centuries. Finally, Melka Kunture preserves a profound sequence of human evolution stretching back over 1.7 million years, along an archaeological corridor that also marked the medieval boundary between pagan and Christian Ethiopia.',
     highlights: [
