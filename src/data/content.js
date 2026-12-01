@@ -79,19 +79,20 @@ export const tours = [
     ],
   },
   {
-    id: 'north day-trip',
-    title: 'Day Trip: Debre Libanos & Blue Nile Gorge',
+    id: 'north-day-trip',
+    title: 'Debre Libanos and The Blue Nile Gorge',
     duration: 'Full day',
     groupSize: 'Up to 8',
-    image: '/img/blog-index.jpg',
+    image: '/img/debre-libanos.jpg (2)',
     summary:
       'Escape the city for breathtaking highland scenery, an ancient monastery, and one of Africa\'s most spectacular natural wonders.',
+    details:
+      'Debre Libanos is one of the oldest and most revered monasteries in Ethiopia, founded in 1284 and situated 110 km north of Addis Ababa. It remains both a major pilgrimage destination and one of Ethiopia\'s most scenic cultural sites. The nearby Portuguese Bridge offers dramatic views of the Jemma River Gorge, whose rocky cliffs and thick vegetation are a premier spot for seeing families of endemic Gelada baboons and rare highland birds, including Lammergeyers and Rüppell\'s vultures.',
     highlights: [
-      'Debre Libanos Monastery (16th century)',
-      'Blue Nile Gorge panoramic viewpoint',
-      'Gelada baboon spotting',
-      'Portuguese bridge historical site',
-      'Scenic highland road journey',
+      'Monasteries',
+      'Portuguese Bridge',
+      'Gelada baboons and endemic birds',
+      'Jemma River Gorge',
     ],
   },
   {
@@ -110,6 +111,21 @@ export const tours = [
     ],
   },
   {
+    id: 'south-ancient-sites',
+    title: 'Tiya, Adadi Maryam & Melka Kunture',
+    duration: 'Full day',
+    groupSize: 'Up to 8',
+    image: '/img/tiya-stelae.jpg',
+    summary:
+      'Road to three ancient southern sites featuring archaeology, a rock-hewn church, and mysterious monuments.',
+    details:
+      'Tiya Stelae is a UNESCO World Heritage site since 1980, featuring 36 ancient monuments—including 32 carved pillars with enigmatic symbols—that reflect early human culture. Adadi Maryam is Ethiopia\'s southernmost functioning rock-hewn church, dated by scholars to the 12th–14th centuries in an area marking a medieval cultural boundary. Melka Kunture preserves a deep-time sequence of human evolution stretching back over 1.7 million years, with finds dated through volcanic deposits.',
+    highlights: [
+      'Megalithic monuments & stone stelae',
+      'A rock-hewn monolithic church',
+      'Archaeological on-site museum complex',
+    ],
+  },
     id: 'custom',
     title: 'Custom Tour',
     duration: 'Your choice',
