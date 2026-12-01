@@ -79,22 +79,20 @@ export const tours = [
     ],
   },
   {
-    id: 'north-day-trip',
-    title: 'Debre Libanos and The Blue Nile Gorge',
+    id: 'debre-libanos-blue-nile-gorge',
+    title: 'Day Trip: Debre Libanos & The Blue Nile Gorge',
     duration: 'Full day',
     groupSize: 'Up to 8',
-    image: '/img/debre-libanos.jpg (2)',
+    image: '/img/debre-libanos.jpg (2).jpg',
     summary:
-      'Escape the city for breathtaking highland scenery, an ancient monastery, and one of Africa\'s most spectacular natural wonders.',
-    details:
-      'Debre Libanos is one of the oldest and most revered monasteries in Ethiopia, founded in 1284 and situated 110 km north of Addis Ababa. It remains both a major pilgrimage destination and one of Ethiopia\'s most scenic cultural sites. The nearby Portuguese Bridge offers dramatic views of the Jemma River Gorge, whose rocky cliffs and thick vegetation are a premier spot for seeing families of endemic Gelada baboons and rare highland birds, including Lammergeyers and Rüppell\'s vultures.',
+      "Escape the city for breathtaking highland scenery, an ancient monastery, and one of Africa's most spectacular natural wonders. Debre Libanos is one of the oldest and most revered monasteries in Ethiopia, founded in 1284. Situated 110 km north of Addis Ababa, it remains both a major pilgrimage destination and one of Ethiopia’s most scenic cultural sites. Nearby, the Portuguese Bridge offers dramatic views of the scenic wonders of the Jemma River Gorge. The rocky cliffs and thick vegetation pocketed along the gorge make it a premier destination for spotting families of endemic Gelada baboons as well as rare highland birds, including Lammergeyers and Rüppell’s Vultures.",
     highlights: [
       'Monasteries',
       'Portuguese Bridge',
-      'Gelada baboons and endemic birds',
+      'Gelada baboons & endemic birds',
       'Jemma River Gorge',
     ],
-  },
+  }
   {
     id: 'southward-day-trip',
     title: 'Day Trip: Wonchi Crater Lake & Ambo',
@@ -111,15 +109,15 @@ export const tours = [
     ],
   },
   {
-    id: 'south-ancient-sites',
-    title: 'Tiya, Adadi Maryam & Melka Kunture',
+    id: 'tiya-adadi-melka-kunture',
+    title: 'Day Trip: Tiya Stelae, Adadi Mariam & Melka Kunture',
     duration: 'Full day',
     groupSize: 'Up to 8',
     image: '/img/tiya-stelae.jpg',
     summary:
-      'Road to three ancient southern sites featuring archaeology, a rock-hewn church, and mysterious monuments.',
+      'Journey along the road to three ancient southern landmarks—exploring prehistoric archaeology, a rock-hewn church, and mysterious megalithic monuments.',
     details:
-      'Tiya Stelae is a UNESCO World Heritage site since 1980, featuring 36 ancient monuments—including 32 carved pillars with enigmatic symbols—that reflect early human culture. Adadi Maryam is Ethiopia\'s southernmost functioning rock-hewn church, dated by scholars to the 12th–14th centuries in an area marking a medieval cultural boundary. Melka Kunture preserves a deep-time sequence of human evolution stretching back over 1.7 million years, with finds dated through volcanic deposits.',
+    'Tiya Stelae is a UNESCO World Heritage site (inscribed in 1980) featuring 36 ancient monuments, including 32 heavily carved pillars decorated with enigmatic symbols that reflect the fascinating lifestyle and culture of early humans. Nearby Adadi Mariam is Ethiopia’s southernmost functioning rock-hewn monolithic church, dated by scholars between the 12th and 14th centuries. Finally, Melka Kunture preserves a profound sequence of human evolution stretching back over 1.7 million years, along an archaeological corridor that also marked the medieval boundary between pagan and Christian Ethiopia.',
     highlights: [
       'Megalithic monuments & stone stelae',
       'A rock-hewn monolithic church',
