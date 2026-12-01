@@ -113,7 +113,7 @@ export const tours = [
     title: 'Day Trip: Tiya Stelae, Adadi Mariam & Melka Kunture',
     duration: 'Full day',
     groupSize: 'Up to 8',
-    image: '/img/tiya-stelae.jpg.jpg',
+    image: '/img/tiya-stelae.jpg (2).jpg',
     summary:
       'Journey along the road to three ancient southern landmarks—exploring prehistoric archaeology, a rock-hewn church, and mysterious megalithic monuments. Tiya Stelae is a UNESCO World Heritage site (inscribed in 1980) featuring 36 ancient monuments, including 32 heavily carved pillars decorated with enigmatic symbols that reflect the fascinating lifestyle and culture of early humans. Nearby Adadi Mariam is Ethiopia’s southernmost functioning rock-hewn monolithic church, dated by scholars between the 12th and 14th centuries. Finally, Melka Kunture preserves a profound sequence of human evolution stretching back over 1.7 million years, along an archaeological corridor that also marked the medieval boundary between pagan and Christian Ethiopia.',
     highlights: [
